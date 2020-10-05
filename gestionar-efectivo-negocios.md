@@ -1,0 +1,1 @@
+[gestionar efectivo negocios](https://www.prosegur.es/negocios-y-pymes/soluciones-efectivo/smart-cash)
